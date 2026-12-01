@@ -63,7 +63,7 @@ services:
       retries: 30
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD:?set REDIS_PASSWORD in deploy/.env}"]
     volumes: [redis-data:/data]
     restart: unless-stopped
