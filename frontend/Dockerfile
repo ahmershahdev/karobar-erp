@@ -9,7 +9,7 @@ ARG VITE_API_BASE_URL=
 ENV VITE_SITE_URL=${VITE_SITE_URL} VITE_API_BASE_URL=${VITE_API_BASE_URL}
 RUN npm run build
 
-FROM nginx:1.31.8-alpine
+FROM nginx:1.31.10-alpine
 COPY deploy/nginx/nginx.conf /etc/nginx/nginx.conf
 COPY deploy/nginx/site.conf /etc/nginx/conf.d/default.conf
 COPY deploy/nginx/snippets /etc/nginx/snippets
